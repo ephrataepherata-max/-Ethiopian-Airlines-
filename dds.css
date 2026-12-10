@@ -70,7 +70,7 @@
         }
     /* HOME PAGE */
     .hero{
-        background-image: linear-gradient(rgba(0,0,0,0.5)),url("./airlines\ pic/zz.jpg");
+        background-image: linear-gradient(rgba(0,0,0,0.5)),url("zz.jpg");
         min-height:390px;
         border-radius:14px;
         padding:70px 8%;
