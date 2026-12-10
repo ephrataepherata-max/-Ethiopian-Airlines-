@@ -24,8 +24,8 @@
         
     }
         .header{
-            background-image: url('./airlines\ pic/' );
-           background: url('header-banner.png') center/cover;
+            background-image: url('./image/header-banner.png');
+           background: url('./image/header-banner.png') center/cover;
             margin-bottom: 0px ;
             width: auto;
             height: 120px;
@@ -70,7 +70,7 @@
         }
     /* HOME PAGE */
     .hero{
-        background-image: linear-gradient(rgba(0,0,0,0.5)),url("./airlines\ pic/zz.jpg");
+        background-image: linear-gradient(rgba(0,0,0,0.5)),url("./image/zz.jpg");
         min-height:390px;
         border-radius:14px;
         padding:70px 8%;
@@ -79,7 +79,7 @@
         color:white;
         min-height:390px;
         
-        background:linear-gradient(90deg,rgba(0,50,30,.82),rgba(0,50,30,.2)),url(' ') center/cover
+        background:linear-gradient(90deg,rgba(0,50,30,.82),rgba(0,50,30,.2)),url('./image/zz.jpg') center/cover
     }
     .hero h1{
         font-size:clamp(30px,5vw,52px);
